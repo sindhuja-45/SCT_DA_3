@@ -33,7 +33,7 @@ The dashboard helps identify employee turnover patterns based on age group, depa
 
 ## Dashboard Preview
 
-![TASK3 DASHBOARD](DASHBOARD.png)
+![ATTRITION DASHBOARD](TASK3 DASHBOARD.png)
 
 ## Insights
 
